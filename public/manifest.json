@@ -1,0 +1,33 @@
+{
+  "name": "VerifyPay",
+  "short_name": "VerifyPay",
+  "description": "Sistema profesional de verificación y gestión de pagos. Accede a tu cuenta para gestionar transacciones de forma segura.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2937",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "es",
+  "categories": ["finance", "business", "verificación", "transacciones", "sistema de pagos"],
+  "icons": [
+    {
+      "src": "/images/logo/sidebar-logo-dark.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/logo/sidebar-logo-dark.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/logo/sidebar-logo-dark.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+} 
